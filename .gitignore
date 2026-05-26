@@ -1,0 +1,5 @@
+# Ignore sensitive or generated files
+config/database.php  # If you add real credentials later
+*.log
+vendor/  # If using Composer
+.DS_Store

@@ -1,0 +1,7 @@
+RewriteEngine On
+RewriteBase /hostel_feedback/public/
+
+# If file or directory doesn’t exist, redirect all to index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [QSA,L]
